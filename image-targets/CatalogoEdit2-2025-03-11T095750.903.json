@@ -1,0 +1,30 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 135,
+    "width": 810,
+    "height": 1080,
+    "isRotated": false,
+    "originalWidth": 1080,
+    "originalHeight": 1080
+  },
+  "imagePath": "image-targets/CatalogoEdit2-2025-03-11T095750.903_luminance.webp",
+  "metadata": {
+    "imagePath": "image-targets/CatalogoEdit2-2025-03-11T095750.903_luminance.jpg",
+    "type": "PLANAR",
+    "metadata": {
+      "titulo": "Modelo 3D Principal",
+      "id": 101
+    }
+  },
+  "name": "CatalogoEdit2-2025-03-11T095750.903",
+  "resources": {
+    "originalImage": "CatalogoEdit2-2025-03-11T095750.903_original.webp",
+    "croppedImage": "CatalogoEdit2-2025-03-11T095750.903_cropped.webp",
+    "thumbnailImage": "CatalogoEdit2-2025-03-11T095750.903_thumbnail.webp",
+    "luminanceImage": "CatalogoEdit2-2025-03-11T095750.903_luminance.webp"
+  },
+  "created": 1796140170662,
+  "updated": 1796141089864
+}
